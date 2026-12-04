@@ -22910,6 +22910,239 @@
       },
       "provenance": "LIVE_PRE_DELIVERY",
       "broker_execution": "UNKNOWN"
+    },
+    "2026-12-04-f8985c1661b89c55d5f4": {
+      "id": "2026-12-04-f8985c1661b89c55d5f4",
+      "schema": "BOSQUE_LEARNING_V1",
+      "captured_at": "2026-12-04T00:41:59.829348+00:00",
+      "source_candle": "2026-12-04T00:40:00+00:00",
+      "parameters": {
+        "min_risk_pips": 20,
+        "max_risk_pips": 80,
+        "min_score": 70,
+        "min_rr": 2.0,
+        "signal_policy": "SETUP_DIRECTION_CYCLE_V2",
+        "execution_model": "ZONE_WAIT_M5_OPEN_TP2_V3",
+        "entry_logic_version": "V3_20260929_INTRABAR_RESEARCH",
+        "entry_mode": "INTRABAR",
+        "strategy_focus": {
+          "mode": "PREFERENCE",
+          "priority": "BREAKOUT RETEST",
+          "directions": [
+            "BUY",
+            "SELL"
+          ],
+          "sessions": "ALL"
+        },
+        "gap_rules": {
+          "timeframe": "M15",
+          "retest": "M5",
+          "max_age_minutes": 240,
+          "min_gap_pips": 1,
+          "min_body_ratio": 0.5,
+          "first_retest_only": true
+        },
+        "entry_wait_minutes": 30,
+        "range_max_efficiency": 0.35,
+        "range_max_slope_ratio": 0.5,
+        "range_max_atr_width": 6.0,
+        "entry_zone_policy": "RISK_RR_DIRECTIONAL_40_PIPS_V1",
+        "entry_zone_max_pips": 40,
+        "round_trip_cost_pips": null
+      },
+      "decision_hash": "b14e7b6c4c581d13d4e6ed93ca4a235c1f0a7c9bcc81af504a1cce3eb523c0a3",
+      "decision": "REJECTED_CANDIDATE",
+      "blocked_by": [
+        "score",
+        "news"
+      ],
+      "features": {
+        "direction": "SELL",
+        "opportunity": "SELL LIQUIDITY SWEEP",
+        "score": 55,
+        "session": "ASIAN",
+        "h1": {
+          "direction": "RANGE",
+          "bos": "BEARISH BOS",
+          "swing_high": 3765.76916,
+          "swing_low": 3738.17981
+        },
+        "m15": {
+          "direction": "BEARISH",
+          "bos": null,
+          "swing_high": 3735.56011,
+          "swing_low": 3726.11365
+        },
+        "m5": {
+          "direction": "BULLISH",
+          "bos": null,
+          "swing_high": 3741.39479,
+          "swing_low": 3731.34328
+        },
+        "confirmation": {
+          "confirmed": true,
+          "bos": null,
+          "candle": true,
+          "momentum": "BEARISH",
+          "reason": "M5 bearish candle + momentum"
+        },
+        "pd": {
+          "zone": "DISCOUNT",
+          "equilibrium": 3745.94,
+          "high": 3765.77,
+          "low": 3726.11
+        },
+        "liquidity": {
+          "buy_side_sweep": true,
+          "sell_side_sweep": false,
+          "swept_level": 3735.56011,
+          "description": "BUY-SIDE LIQUIDITY SWEPT"
+        },
+        "range": {
+          "is_range": false,
+          "efficiency": 0.4667,
+          "slope_ratio": 0.724,
+          "atr_width": 7.3917,
+          "high": 3765.76916,
+          "low": 3726.11365,
+          "width": 39.65551000000005,
+          "location": 0.13688539121045548
+        },
+        "volatility": {
+          "atr": 4.64,
+          "atr_pips": 46.4,
+          "condition": "NORMAL"
+        },
+        "news": {
+          "evidence": {
+            "checked_at": "2026-12-04T08:42:00.253500+08:00",
+            "requested_from": "2026-12-03",
+            "requested_to": "2026-12-06",
+            "events_received": null,
+            "usd_high_events": 0,
+            "nearby_usd_high_events": 0,
+            "skipped_usd_times": 0,
+            "unclassified_high_events": 0,
+            "coverage_status": "UNVERIFIED",
+            "events": []
+          },
+          "block_before_minutes": 30,
+          "block_after_minutes": 30,
+          "currency": "USD",
+          "source": "FinanceCalendar",
+          "source_url": "https://www.financecalendar.com/",
+          "event": null,
+          "time": null,
+          "minutes_to_news": null,
+          "high_impact": null,
+          "status": "ERROR",
+          "filter": "BLOCK",
+          "reason": "Sumber berita gagal disahkan; signal ditahan",
+          "error_type": "HTTPError"
+        },
+        "gates": {
+          "setup": true,
+          "score": false,
+          "m5_confirmation": true,
+          "risk": true,
+          "rr": true,
+          "news": false,
+          "data": true,
+          "strategy_focus": true
+        },
+        "plan": {
+          "valid": true,
+          "direction": "SELL",
+          "entry": 3735.14,
+          "sl": 3742.32,
+          "risk_pips": 71.8,
+          "tp1": 3729.14,
+          "tp2": 3720.78,
+          "tp3": 3713.6,
+          "tp1_pips": 60,
+          "tp2_pips": 143.6,
+          "tp3_pips": 215.4,
+          "rr_tp1": 0.84,
+          "rr_tp2": 2.0,
+          "rr_tp3": 3.0,
+          "risk_level": "MEDIUM"
+        },
+        "data_health": {
+          "status": "INTRABAR_SNAPSHOT",
+          "allowed": true,
+          "checked_at": "2026-12-04T00:41:59.829348+00:00",
+          "last_candle_open": "2026-12-04T00:35:00+00:00",
+          "last_candle_close": "2026-12-04T00:40:00+00:00",
+          "close_age_minutes": 2.0,
+          "max_close_age_minutes": 10,
+          "recent_gap_count": 0,
+          "reason": "Snapshot M5 sedang terbentuk; belum candle close",
+          "entry_mode": "INTRABAR",
+          "observed_at": "2026-12-04T00:41:59.829348+00:00",
+          "current_candle_open": "2026-12-04T00:40:00+00:00",
+          "current_candle_close": "2026-12-04T00:45:00+00:00",
+          "quote_timestamp_verified": false,
+          "provider_evidence": {
+            "received_at": "2026-12-04T00:41:59.829348+00:00",
+            "expected_current_open": "2026-12-04T00:40:00+00:00",
+            "latest_returned_open": "2026-12-04T00:40:00+00:00",
+            "latest_open_age_seconds": 119.829,
+            "missing_current_intervals": 0,
+            "returned_bars": 500,
+            "current_bar_count": 1,
+            "provider_meta": {
+              "symbol": "XAU/USD",
+              "interval": "5min",
+              "currency_base": "Gold Spot",
+              "currency_quote": "US Dollar",
+              "exchange": null,
+              "exchange_timezone": null,
+              "type": "Precious Metal"
+            },
+            "quote_timestamp_verified": false
+          }
+        },
+        "entry_timing": {
+          "mode": "INTRABAR",
+          "observed_at": "2026-12-04T08:41:59.829348+08:00"
+        },
+        "setup_evidence": null,
+        "last_m5": {
+          "datetime": "2026-12-04T00:40:00+00:00",
+          "open": 3736.56036,
+          "high": 3736.56036,
+          "low": 3734.96676,
+          "close": 3735.14247
+        },
+        "entry_window": {
+          "status": "AVAILABLE",
+          "low": 3735.14,
+          "high": 3739.14,
+          "min_risk_pips": 20.0,
+          "max_risk_pips": 80.0,
+          "width_pips": 40.0,
+          "max_width_pips": 40,
+          "policy": "RISK_RR_DIRECTIONAL_40_PIPS_V1",
+          "min_rr": 2.0,
+          "basis": "FROZEN_SL_TP2_BEFORE_COSTS"
+        },
+        "distances_price": {
+          "h1": {
+            "swing_high": -30.626690000000053,
+            "swing_low": -3.037340000000313
+          },
+          "m15": {
+            "swing_high": -0.41764000000011947,
+            "swing_low": 9.028819999999996
+          },
+          "m5": {
+            "swing_high": -6.252320000000054,
+            "swing_low": 3.799189999999726
+          }
+        }
+      },
+      "provenance": "LIVE_PRE_DELIVERY",
+      "broker_execution": "UNKNOWN"
     }
   }
 }
