@@ -4,11 +4,11 @@
     "version": "SCALPING V3",
     "symbol": "XAU/USD",
     "timeframe": "H1 → M15 → M5",
-    "timestamp": "2026-12-09T07:41:21.867085+08:00",
+    "timestamp": "2026-12-09T07:46:10.912549+08:00",
     "entry_mode": "INTRABAR",
     "entry_logic_version": "V3_20260929_INTRABAR_RESEARCH"
   },
-  "latest_price": 3754.0,
+  "latest_price": 3756.57,
   "session": "ASIAN",
   "market_mode": "RANGING",
   "regime": {
@@ -26,14 +26,14 @@
     }
   },
   "volatility": {
-    "atr": 2.66,
-    "atr_pips": 26.6,
+    "atr": 2.84,
+    "atr_pips": 28.4,
     "condition": "NORMAL"
   },
   "pd": {
     "zone": "DISCOUNT",
-    "equilibrium": 3762.33,
-    "high": 3772.87,
+    "equilibrium": 3761.4,
+    "high": 3771.02,
     "low": 3751.78
   },
   "liquidity": {
@@ -50,7 +50,7 @@
   },
   "news": {
     "evidence": {
-      "checked_at": "2026-12-09T07:41:22.466337+08:00",
+      "checked_at": "2026-12-09T07:46:11.280613+08:00",
       "requested_from": "2026-12-08",
       "requested_to": "2026-12-11",
       "events_received": null,
@@ -79,7 +79,7 @@
     "type": "BUY LIQUIDITY SWEEP",
     "direction": "BUY",
     "valid": true,
-    "score": 30
+    "score": 55
   },
   "signal": {
     "active": false,
@@ -117,30 +117,43 @@
       "entry_zone_max_pips": 40
     },
     "entry_mode": "INTRABAR",
-    "observed_at": "2026-12-09T07:41:22.060771+08:00",
-    "source_candle": "2026-12-08T23:40:00+00:00",
+    "observed_at": "2026-12-09T07:46:11.063419+08:00",
+    "source_candle": null,
     "setup_evidence": null,
-    "learning_id": "2026-12-09-779fa417965eaf225320",
+    "learning_id": "2026-12-09-719b8ca4d0520a75e0f4",
     "id": null,
     "direction": "BUY",
     "opportunity": "BUY LIQUIDITY SWEEP",
-    "score": 30,
-    "timestamp": "2026-12-09T07:41:21.867085+08:00",
+    "score": 55,
+    "timestamp": "2026-12-09T07:46:10.912549+08:00",
     "delivery": {
       "allowed": false,
-      "status": "WAIT",
-      "id": "8f9deefc5968badd",
-      "policy": "DIRECTION_SETUP_CYCLE_V1"
+      "status": "DATA_BLOCKED",
+      "id": null,
+      "reason": "Snapshot candle M5 semasa belum tersedia daripada provider"
     }
   },
   "plan": {
-    "valid": false,
-    "reason": "Risk 19.1 pips outside 20-80"
+    "valid": true,
+    "direction": "BUY",
+    "entry": 3756.57,
+    "sl": 3752.06,
+    "risk_pips": 45.1,
+    "tp1": 3762.57,
+    "tp2": 3768.57,
+    "tp3": 3774.57,
+    "tp1_pips": 60,
+    "tp2_pips": 120,
+    "tp3_pips": 180,
+    "rr_tp1": 1.33,
+    "rr_tp2": 2.66,
+    "rr_tp3": 3.99,
+    "risk_level": "MEDIUM"
   },
   "potential": {
-    "tp1_pips": null,
-    "tp2_pips": null,
-    "tp3_pips": null
+    "tp1_pips": 60,
+    "tp2_pips": 120,
+    "tp3_pips": 180
   },
   "h1": {
     "direction": "RANGE",
@@ -150,9 +163,9 @@
     "condition": "RANGING"
   },
   "m15": {
-    "direction": "BEARISH",
+    "direction": "RANGE",
     "bos": null,
-    "swing_high": 3761.10691,
+    "swing_high": 3761.91521,
     "swing_low": 3754.83927,
     "setup": {
       "direction": "BUY",
@@ -163,8 +176,8 @@
       ],
       "pd": {
         "zone": "DISCOUNT",
-        "equilibrium": 3762.33,
-        "high": 3772.87,
+        "equilibrium": 3761.4,
+        "high": 3771.02,
         "low": 3751.78
       },
       "liquidity": {
@@ -174,20 +187,20 @@
         "description": "SELL-SIDE LIQUIDITY SWEPT"
       },
       "structure": {
-        "direction": "BEARISH",
+        "direction": "RANGE",
         "bos": null,
-        "swing_high": 3761.10691,
+        "swing_high": 3761.91521,
         "swing_low": 3754.83927
       },
       "range": {
         "is_range": false,
-        "efficiency": 0.3625,
-        "slope_ratio": 0.6372,
-        "atr_width": 5.2053,
-        "high": 3772.87304,
+        "efficiency": 0.3808,
+        "slope_ratio": 0.6811,
+        "atr_width": 4.9033,
+        "high": 3771.01598,
         "low": 3751.7821,
-        "width": 21.090940000000046,
-        "location": 0.19126553866257004
+        "width": 19.233880000000227,
+        "location": 0.24890297745436457
       }
     }
   },
@@ -197,36 +210,36 @@
     "swing_high": 3759.2629,
     "swing_low": 3752.62684,
     "confirmation": {
-      "confirmed": false,
+      "confirmed": true,
       "bos": null,
-      "candle": false,
-      "momentum": "NEUTRAL",
-      "reason": "NO CONFIRMATION"
+      "candle": true,
+      "momentum": "BULLISH",
+      "reason": "M5 bullish candle + momentum"
     }
   },
   "filters": {
     "score": false,
     "setup": true,
-    "m5_confirmation": false,
-    "risk": false,
-    "rr": false,
+    "m5_confirmation": true,
+    "risk": true,
+    "rr": true,
     "news": false,
     "session": false,
-    "data": true,
+    "data": false,
     "strategy_focus": true,
     "session_blocking": false
   },
   "confirmations": {
     "h1_bias": "RANGE",
     "m15_setup": "BUY LIQUIDITY SWEEP",
-    "m5_confirmation": "NO CONFIRMATION",
+    "m5_confirmation": "M5 bullish candle + momentum",
     "liquidity": "SELL-SIDE LIQUIDITY SWEPT",
     "pd_zone": "DISCOUNT"
   },
   "risk_engine": {
-    "status": "INVALID",
-    "risk_pips": null,
-    "risk_level": null,
+    "status": "VALID",
+    "risk_pips": 45.1,
+    "risk_level": "MEDIUM",
     "min_risk_pips": 20,
     "max_risk_pips": 80,
     "daily_loss_limit": "NOT CONFIGURED",
@@ -245,10 +258,10 @@
   "sop": {
     "news_filter": "BLOCK",
     "session_filter": "NON-PREFERRED",
-    "risk": "UNKNOWN",
+    "risk": "MEDIUM",
     "fresh_zone": "NOT TRACKED",
     "m15_setup": "YES",
-    "m5_confirmation": "NO"
+    "m5_confirmation": "YES"
   },
   "expectancy": {
     "status": "PAPER SIMULATION",
@@ -510,32 +523,32 @@
   },
   "learning_capture": {
     "status": "CAPTURED",
-    "id": "2026-12-09-779fa417965eaf225320",
+    "id": "2026-12-09-719b8ca4d0520a75e0f4",
     "file": "engine/learning/features/2026-12-09.json"
   },
   "data_health": {
-    "status": "INTRABAR_SNAPSHOT",
-    "allowed": true,
-    "checked_at": "2026-12-08T23:41:22.060771+00:00",
-    "last_candle_open": "2026-12-08T23:35:00+00:00",
-    "last_candle_close": "2026-12-08T23:40:00+00:00",
-    "close_age_minutes": 1.37,
+    "status": "BLOCKED",
+    "allowed": false,
+    "checked_at": "2026-12-08T23:46:11.063419+00:00",
+    "last_candle_open": "2026-12-08T23:40:00+00:00",
+    "last_candle_close": "2026-12-08T23:45:00+00:00",
+    "close_age_minutes": 1.18,
     "max_close_age_minutes": 10,
     "recent_gap_count": 0,
-    "reason": "Snapshot M5 sedang terbentuk; belum candle close",
+    "reason": "Snapshot candle M5 semasa belum tersedia daripada provider",
     "entry_mode": "INTRABAR",
-    "observed_at": "2026-12-08T23:41:22.060771+00:00",
-    "current_candle_open": "2026-12-08T23:40:00+00:00",
-    "current_candle_close": "2026-12-08T23:45:00+00:00",
+    "observed_at": "2026-12-08T23:46:11.063419+00:00",
+    "current_candle_open": null,
+    "current_candle_close": null,
     "quote_timestamp_verified": false,
     "provider_evidence": {
-      "received_at": "2026-12-08T23:41:22.060771+00:00",
-      "expected_current_open": "2026-12-08T23:40:00+00:00",
+      "received_at": "2026-12-08T23:46:11.063419+00:00",
+      "expected_current_open": "2026-12-08T23:45:00+00:00",
       "latest_returned_open": "2026-12-08T23:40:00+00:00",
-      "latest_open_age_seconds": 82.061,
-      "missing_current_intervals": 0,
+      "latest_open_age_seconds": 371.063,
+      "missing_current_intervals": 1,
       "returned_bars": 500,
-      "current_bar_count": 1,
+      "current_bar_count": 0,
       "provider_meta": {
         "symbol": "XAU/USD",
         "interval": "5min",
@@ -566,31 +579,26 @@
     {
       "opportunity": "BUY LIQUIDITY SWEEP",
       "direction": "BUY",
-      "score": 30,
+      "score": 55,
       "eligible": false,
       "selected": true,
-      "reason": "Risk 19.1 pips outside 20-80",
+      "reason": null,
       "blocked_by": [
-        "m5_confirmation",
-        "score",
-        "risk",
-        "rr"
+        "score"
       ],
       "zone": null
     }
   ],
   "entry_timing": {
     "mode": "INTRABAR",
-    "observed_at": "2026-12-09T07:41:22.060771+08:00",
-    "current_candle_close": "2026-12-08T23:45:00+00:00",
+    "observed_at": "2026-12-09T07:46:11.063419+08:00",
+    "current_candle_close": null,
     "note": "Signal M5 intrabar pada snapshot scan; boleh berubah sebelum candle tutup. Bukan tick stream."
   },
   "gate_reasons": {
-    "score": "Skor 30/100 < minimum 70",
-    "m5_confirmation": "BOS atau candle + momentum BUY belum sah",
-    "risk": "SL 19.1 pips bawah minimum 20 pips",
-    "rr": "Belum dikira: risk tidak lulus",
-    "news": "Sumber berita gagal disahkan; signal ditahan"
+    "score": "Skor 55/100 < minimum 70",
+    "news": "Sumber berita gagal disahkan; signal ditahan",
+    "data": "Snapshot candle M5 semasa belum tersedia daripada provider"
   },
   "diagnostics": {
     "limits": {
@@ -599,17 +607,24 @@
       "max_risk_pips": 80,
       "min_rr": 2.0
     },
-    "risk_distance_pips": 19.1,
+    "risk_distance_pips": 45.1,
     "blocking_reasons": [
-      "Skor 30/100 < minimum 70",
-      "BOS atau candle + momentum BUY belum sah",
-      "SL 19.1 pips bawah minimum 20 pips",
-      "Belum dikira: risk tidak lulus",
+      "Snapshot candle M5 semasa belum tersedia daripada provider",
+      "Skor 55/100 < minimum 70",
       "Sumber berita gagal disahkan; signal ditahan"
     ]
   },
   "entry_window": {
-    "status": "UNAVAILABLE"
+    "status": "AVAILABLE",
+    "low": 3754.06,
+    "high": 3756.57,
+    "min_risk_pips": 20.0,
+    "max_risk_pips": 80.0,
+    "width_pips": 25.1,
+    "max_width_pips": 40,
+    "policy": "RISK_RR_DIRECTIONAL_40_PIPS_V1",
+    "min_rr": 2.0,
+    "basis": "FROZEN_SL_TP2_BEFORE_COSTS"
   },
   "market_data_audit": {
     "checked_at": "2026-10-16T05:30:42.934071+08:00",
@@ -714,11 +729,11 @@
     "mode": "DATA_COLLECTION_ONLY",
     "model_trained": false,
     "live_decisions_modified": false,
-    "updated_at": "2026-12-09T07:41:21.867085+08:00",
+    "updated_at": "2026-12-09T07:46:10.912549+08:00",
     "day_myt": "2026-12-09",
-    "captured_today": 92,
-    "candidates_today": 24,
-    "rejected_today": 24,
+    "captured_today": 93,
+    "candidates_today": 25,
+    "rejected_today": 25,
     "linked_trades": 1,
     "closed_paper": 1,
     "gross_research_rows": 1,
@@ -727,7 +742,7 @@
     "excluded_legacy_trades": 20,
     "last_capture": {
       "status": "CAPTURED",
-      "id": "2026-12-09-779fa417965eaf225320",
+      "id": "2026-12-09-719b8ca4d0520a75e0f4",
       "file": "engine/learning/features/2026-12-09.json"
     },
     "features_file": "engine/learning/features/2026-12-09.json",
@@ -3951,7 +3966,7 @@
     },
     "historical_fill_exceptions": 6,
     "version": "SCALPING V3",
-    "last_updated": "2026-12-09T07:41:21.867085+08:00",
+    "last_updated": "2026-12-09T07:46:10.912549+08:00",
     "execution": "New paper trades wait up to 30 minutes after alert for a full M5 open inside the frozen zone with risk 20–80 pips and RR TP2 >= 2. Wick-only touches are not fills. Pre-fill SL/TP2 touches invalidate the plan. TP2 exit. Earlier models keep original rules.",
     "signal_policy": "SETUP_DIRECTION_CYCLE_V2"
   },
@@ -3960,34 +3975,34 @@
       "status": "ACTIVE"
     },
     "telegram": {
-      "status": "WAIT",
-      "checked_at": "2026-12-09T07:41:21.867085+08:00",
+      "status": "DATA_BLOCKED",
+      "checked_at": "2026-12-09T07:46:10.912549+08:00",
       "delivery_tested": false,
       "uncertain_deliveries": []
     },
     "engine": {
-      "status": "INTRABAR_SNAPSHOT",
-      "allowed": true,
-      "checked_at": "2026-12-08T23:41:22.060771+00:00",
-      "last_candle_open": "2026-12-08T23:35:00+00:00",
-      "last_candle_close": "2026-12-08T23:40:00+00:00",
-      "close_age_minutes": 1.37,
+      "status": "BLOCKED",
+      "allowed": false,
+      "checked_at": "2026-12-08T23:46:11.063419+00:00",
+      "last_candle_open": "2026-12-08T23:40:00+00:00",
+      "last_candle_close": "2026-12-08T23:45:00+00:00",
+      "close_age_minutes": 1.18,
       "max_close_age_minutes": 10,
       "recent_gap_count": 0,
-      "reason": "Snapshot M5 sedang terbentuk; belum candle close",
+      "reason": "Snapshot candle M5 semasa belum tersedia daripada provider",
       "entry_mode": "INTRABAR",
-      "observed_at": "2026-12-08T23:41:22.060771+00:00",
-      "current_candle_open": "2026-12-08T23:40:00+00:00",
-      "current_candle_close": "2026-12-08T23:45:00+00:00",
+      "observed_at": "2026-12-08T23:46:11.063419+00:00",
+      "current_candle_open": null,
+      "current_candle_close": null,
       "quote_timestamp_verified": false,
       "provider_evidence": {
-        "received_at": "2026-12-08T23:41:22.060771+00:00",
-        "expected_current_open": "2026-12-08T23:40:00+00:00",
+        "received_at": "2026-12-08T23:46:11.063419+00:00",
+        "expected_current_open": "2026-12-08T23:45:00+00:00",
         "latest_returned_open": "2026-12-08T23:40:00+00:00",
-        "latest_open_age_seconds": 82.061,
-        "missing_current_intervals": 0,
+        "latest_open_age_seconds": 371.063,
+        "missing_current_intervals": 1,
         "returned_bars": 500,
-        "current_bar_count": 1,
+        "current_bar_count": 0,
         "provider_meta": {
           "symbol": "XAU/USD",
           "interval": "5min",
