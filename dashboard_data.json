@@ -6,7 +6,8 @@
     "timeframe": "H1 → M15 → M5",
     "timestamp": "2026-12-10T13:11:16.836671+08:00",
     "entry_mode": "INTRABAR",
-    "entry_logic_version": "V3_20260929_INTRABAR_RESEARCH"
+    "entry_logic_version": "V3_20260929_INTRABAR_RESEARCH",
+    "last_failure_at": "2026-12-10T13:16:39.797729+08:00"
   },
   "latest_price": 3802.08,
   "session": "ASIAN",
@@ -127,10 +128,8 @@
     "score": 0,
     "timestamp": "2026-12-10T13:11:16.836671+08:00",
     "delivery": {
-      "allowed": false,
       "status": "DATA_BLOCKED",
-      "id": null,
-      "reason": "Snapshot candle M5 semasa belum tersedia daripada provider"
+      "allowed": false
     }
   },
   "plan": {
@@ -511,39 +510,11 @@
     "file": "engine/learning/features/2026-12-10.json"
   },
   "data_health": {
-    "status": "BLOCKED",
+    "status": "ERROR",
     "allowed": false,
-    "checked_at": "2026-12-10T05:11:16.909665+00:00",
-    "last_candle_open": "2026-12-10T05:05:00+00:00",
-    "last_candle_close": "2026-12-10T05:10:00+00:00",
-    "close_age_minutes": 1.28,
-    "max_close_age_minutes": 10,
-    "recent_gap_count": 0,
-    "reason": "Snapshot candle M5 semasa belum tersedia daripada provider",
-    "entry_mode": "INTRABAR",
-    "observed_at": "2026-12-10T05:11:16.909665+00:00",
-    "current_candle_open": null,
-    "current_candle_close": null,
-    "quote_timestamp_verified": false,
-    "provider_evidence": {
-      "received_at": "2026-12-10T05:11:16.909665+00:00",
-      "expected_current_open": "2026-12-10T05:10:00+00:00",
-      "latest_returned_open": "2026-12-10T05:05:00+00:00",
-      "latest_open_age_seconds": 376.91,
-      "missing_current_intervals": 1,
-      "returned_bars": 500,
-      "current_bar_count": 0,
-      "provider_meta": {
-        "symbol": "XAU/USD",
-        "interval": "5min",
-        "currency_base": "Gold Spot",
-        "currency_quote": "US Dollar",
-        "exchange": null,
-        "exchange_timezone": null,
-        "type": "Precious Metal"
-      },
-      "quote_timestamp_verified": false
-    }
+    "checked_at": "2026-12-10T13:16:39.797729+08:00",
+    "error_type": "ReadTimeout",
+    "reason": "Scan gagal; data terkini belum disahkan"
   },
   "strategy_focus": {
     "enabled": false,
@@ -590,7 +561,7 @@
     "risk": "Belum dikira: tiada arah setup",
     "rr": "Belum dikira: risk tidak lulus",
     "news": "Sumber berita gagal disahkan; signal ditahan",
-    "data": "Snapshot candle M5 semasa belum tersedia daripada provider"
+    "data": "Scan gagal; data terkini belum disahkan"
   },
   "diagnostics": {
     "limits": {
@@ -3968,39 +3939,11 @@
       "uncertain_deliveries": []
     },
     "engine": {
-      "status": "BLOCKED",
+      "status": "ERROR",
       "allowed": false,
-      "checked_at": "2026-12-10T05:11:16.909665+00:00",
-      "last_candle_open": "2026-12-10T05:05:00+00:00",
-      "last_candle_close": "2026-12-10T05:10:00+00:00",
-      "close_age_minutes": 1.28,
-      "max_close_age_minutes": 10,
-      "recent_gap_count": 0,
-      "reason": "Snapshot candle M5 semasa belum tersedia daripada provider",
-      "entry_mode": "INTRABAR",
-      "observed_at": "2026-12-10T05:11:16.909665+00:00",
-      "current_candle_open": null,
-      "current_candle_close": null,
-      "quote_timestamp_verified": false,
-      "provider_evidence": {
-        "received_at": "2026-12-10T05:11:16.909665+00:00",
-        "expected_current_open": "2026-12-10T05:10:00+00:00",
-        "latest_returned_open": "2026-12-10T05:05:00+00:00",
-        "latest_open_age_seconds": 376.91,
-        "missing_current_intervals": 1,
-        "returned_bars": 500,
-        "current_bar_count": 0,
-        "provider_meta": {
-          "symbol": "XAU/USD",
-          "interval": "5min",
-          "currency_base": "Gold Spot",
-          "currency_quote": "US Dollar",
-          "exchange": null,
-          "exchange_timezone": null,
-          "type": "Precious Metal"
-        },
-        "quote_timestamp_verified": false
-      }
+      "checked_at": "2026-12-10T13:16:39.797729+08:00",
+      "error_type": "ReadTimeout",
+      "reason": "Scan gagal; data terkini belum disahkan"
     },
     "trade_alerts": {
       "status": "ACTIVE",
