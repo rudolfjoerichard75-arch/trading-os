@@ -4,11 +4,11 @@
     "version": "SCALPING V3",
     "symbol": "XAU/USD",
     "timeframe": "H1 → M15 → M5",
-    "timestamp": "2026-12-21T11:11:07.263098+08:00",
+    "timestamp": "2026-12-21T11:16:33.256383+08:00",
     "entry_mode": "INTRABAR",
     "entry_logic_version": "V3_20260929_INTRABAR_RESEARCH"
   },
-  "latest_price": 3648.61,
+  "latest_price": 3647.7,
   "session": "ASIAN",
   "market_mode": "NEUTRAL",
   "regime": {
@@ -26,8 +26,8 @@
     }
   },
   "volatility": {
-    "atr": 4.08,
-    "atr_pips": 40.8,
+    "atr": 3.49,
+    "atr_pips": 34.9,
     "condition": "NORMAL"
   },
   "pd": {
@@ -50,7 +50,7 @@
   },
   "news": {
     "evidence": {
-      "checked_at": "2026-12-21T11:11:07.628833+08:00",
+      "checked_at": "2026-12-21T11:16:33.878289+08:00",
       "requested_from": "2026-12-20",
       "requested_to": "2026-12-23",
       "events_received": null,
@@ -117,20 +117,20 @@
       "entry_zone_max_pips": 40
     },
     "entry_mode": "INTRABAR",
-    "observed_at": "2026-12-21T11:11:07.456870+08:00",
-    "source_candle": null,
+    "observed_at": "2026-12-21T11:16:33.449566+08:00",
+    "source_candle": "2026-12-21T03:15:00+00:00",
     "setup_evidence": null,
-    "learning_id": "2026-12-21-028d594ada01a19c753c",
+    "learning_id": "2026-12-21-e4095d5b0e30710116c9",
     "id": null,
     "direction": null,
     "opportunity": "NO VALID SETUP",
     "score": 0,
-    "timestamp": "2026-12-21T11:11:07.263098+08:00",
+    "timestamp": "2026-12-21T11:16:33.256383+08:00",
     "delivery": {
       "allowed": false,
-      "status": "DATA_BLOCKED",
+      "status": "WAIT",
       "id": null,
-      "reason": "Snapshot candle M5 semasa belum tersedia daripada provider"
+      "policy": "DIRECTION_SETUP_CYCLE_V1"
     }
   },
   "plan": {
@@ -178,20 +178,20 @@
       },
       "range": {
         "is_range": true,
-        "efficiency": 0.035,
-        "slope_ratio": 0.0029,
-        "atr_width": 5.1865,
+        "efficiency": 0.0615,
+        "slope_ratio": 0.2046,
+        "atr_width": 5.0407,
         "high": 3687.85957,
         "low": 3645.24478,
         "width": 42.614790000000085,
-        "location": 0.13605253011923593
+        "location": 0.07492328367686792
       }
     }
   },
   "m5": {
     "direction": "BEARISH",
     "bos": null,
-    "swing_high": 3678.90516,
+    "swing_high": 3652.43435,
     "swing_low": 3645.24478,
     "confirmation": {
       "confirmed": false,
@@ -209,7 +209,7 @@
     "rr": false,
     "news": false,
     "session": false,
-    "data": false,
+    "data": true,
     "strategy_focus": true,
     "session_blocking": false
   },
@@ -507,32 +507,32 @@
   },
   "learning_capture": {
     "status": "CAPTURED",
-    "id": "2026-12-21-028d594ada01a19c753c",
+    "id": "2026-12-21-e4095d5b0e30710116c9",
     "file": "engine/learning/features/2026-12-21.json"
   },
   "data_health": {
-    "status": "BLOCKED",
-    "allowed": false,
-    "checked_at": "2026-12-21T03:11:07.456870+00:00",
-    "last_candle_open": "2026-12-21T03:05:00+00:00",
-    "last_candle_close": "2026-12-21T03:10:00+00:00",
-    "close_age_minutes": 1.12,
+    "status": "INTRABAR_SNAPSHOT",
+    "allowed": true,
+    "checked_at": "2026-12-21T03:16:33.449566+00:00",
+    "last_candle_open": "2026-12-21T03:10:00+00:00",
+    "last_candle_close": "2026-12-21T03:15:00+00:00",
+    "close_age_minutes": 1.56,
     "max_close_age_minutes": 10,
     "recent_gap_count": 0,
-    "reason": "Snapshot candle M5 semasa belum tersedia daripada provider",
+    "reason": "Snapshot M5 sedang terbentuk; belum candle close",
     "entry_mode": "INTRABAR",
-    "observed_at": "2026-12-21T03:11:07.456870+00:00",
-    "current_candle_open": null,
-    "current_candle_close": null,
+    "observed_at": "2026-12-21T03:16:33.449566+00:00",
+    "current_candle_open": "2026-12-21T03:15:00+00:00",
+    "current_candle_close": "2026-12-21T03:20:00+00:00",
     "quote_timestamp_verified": false,
     "provider_evidence": {
-      "received_at": "2026-12-21T03:11:07.456870+00:00",
-      "expected_current_open": "2026-12-21T03:10:00+00:00",
-      "latest_returned_open": "2026-12-21T03:05:00+00:00",
-      "latest_open_age_seconds": 367.457,
-      "missing_current_intervals": 1,
+      "received_at": "2026-12-21T03:16:33.449566+00:00",
+      "expected_current_open": "2026-12-21T03:15:00+00:00",
+      "latest_returned_open": "2026-12-21T03:15:00+00:00",
+      "latest_open_age_seconds": 93.45,
+      "missing_current_intervals": 0,
       "returned_bars": 500,
-      "current_bar_count": 0,
+      "current_bar_count": 1,
       "provider_meta": {
         "symbol": "XAU/USD",
         "interval": "5min",
@@ -579,8 +579,8 @@
   ],
   "entry_timing": {
     "mode": "INTRABAR",
-    "observed_at": "2026-12-21T11:11:07.456870+08:00",
-    "current_candle_close": null,
+    "observed_at": "2026-12-21T11:16:33.449566+08:00",
+    "current_candle_close": "2026-12-21T03:20:00+00:00",
     "note": "Signal M5 intrabar pada snapshot scan; boleh berubah sebelum candle tutup. Bukan tick stream."
   },
   "gate_reasons": {
@@ -589,8 +589,7 @@
     "m5_confirmation": "Menunggu arah setup M15",
     "risk": "Belum dikira: tiada arah setup",
     "rr": "Belum dikira: risk tidak lulus",
-    "news": "Sumber berita gagal disahkan; signal ditahan",
-    "data": "Snapshot candle M5 semasa belum tersedia daripada provider"
+    "news": "Sumber berita gagal disahkan; signal ditahan"
   },
   "diagnostics": {
     "limits": {
@@ -601,7 +600,6 @@
     },
     "risk_distance_pips": null,
     "blocking_reasons": [
-      "Snapshot candle M5 semasa belum tersedia daripada provider",
       "Tiada setup M15 V3 yang sah",
       "Skor 0/100 < minimum 70",
       "Menunggu arah setup M15",
@@ -716,9 +714,9 @@
     "mode": "DATA_COLLECTION_ONLY",
     "model_trained": false,
     "live_decisions_modified": false,
-    "updated_at": "2026-12-21T11:11:07.263098+08:00",
+    "updated_at": "2026-12-21T11:16:33.256383+08:00",
     "day_myt": "2026-12-21",
-    "captured_today": 135,
+    "captured_today": 136,
     "candidates_today": 15,
     "rejected_today": 15,
     "linked_trades": 1,
@@ -729,7 +727,7 @@
     "excluded_legacy_trades": 20,
     "last_capture": {
       "status": "CAPTURED",
-      "id": "2026-12-21-028d594ada01a19c753c",
+      "id": "2026-12-21-e4095d5b0e30710116c9",
       "file": "engine/learning/features/2026-12-21.json"
     },
     "features_file": "engine/learning/features/2026-12-21.json",
@@ -3953,7 +3951,7 @@
     },
     "historical_fill_exceptions": 6,
     "version": "SCALPING V3",
-    "last_updated": "2026-12-21T11:11:07.263098+08:00",
+    "last_updated": "2026-12-21T11:16:33.256383+08:00",
     "execution": "New paper trades wait up to 30 minutes after alert for a full M5 open inside the frozen zone with risk 20–80 pips and RR TP2 >= 2. Wick-only touches are not fills. Pre-fill SL/TP2 touches invalidate the plan. TP2 exit. Earlier models keep original rules.",
     "signal_policy": "SETUP_DIRECTION_CYCLE_V2"
   },
@@ -3962,34 +3960,34 @@
       "status": "ACTIVE"
     },
     "telegram": {
-      "status": "DATA_BLOCKED",
-      "checked_at": "2026-12-21T11:11:07.263098+08:00",
+      "status": "WAIT",
+      "checked_at": "2026-12-21T11:16:33.256383+08:00",
       "delivery_tested": false,
       "uncertain_deliveries": []
     },
     "engine": {
-      "status": "BLOCKED",
-      "allowed": false,
-      "checked_at": "2026-12-21T03:11:07.456870+00:00",
-      "last_candle_open": "2026-12-21T03:05:00+00:00",
-      "last_candle_close": "2026-12-21T03:10:00+00:00",
-      "close_age_minutes": 1.12,
+      "status": "INTRABAR_SNAPSHOT",
+      "allowed": true,
+      "checked_at": "2026-12-21T03:16:33.449566+00:00",
+      "last_candle_open": "2026-12-21T03:10:00+00:00",
+      "last_candle_close": "2026-12-21T03:15:00+00:00",
+      "close_age_minutes": 1.56,
       "max_close_age_minutes": 10,
       "recent_gap_count": 0,
-      "reason": "Snapshot candle M5 semasa belum tersedia daripada provider",
+      "reason": "Snapshot M5 sedang terbentuk; belum candle close",
       "entry_mode": "INTRABAR",
-      "observed_at": "2026-12-21T03:11:07.456870+00:00",
-      "current_candle_open": null,
-      "current_candle_close": null,
+      "observed_at": "2026-12-21T03:16:33.449566+00:00",
+      "current_candle_open": "2026-12-21T03:15:00+00:00",
+      "current_candle_close": "2026-12-21T03:20:00+00:00",
       "quote_timestamp_verified": false,
       "provider_evidence": {
-        "received_at": "2026-12-21T03:11:07.456870+00:00",
-        "expected_current_open": "2026-12-21T03:10:00+00:00",
-        "latest_returned_open": "2026-12-21T03:05:00+00:00",
-        "latest_open_age_seconds": 367.457,
-        "missing_current_intervals": 1,
+        "received_at": "2026-12-21T03:16:33.449566+00:00",
+        "expected_current_open": "2026-12-21T03:15:00+00:00",
+        "latest_returned_open": "2026-12-21T03:15:00+00:00",
+        "latest_open_age_seconds": 93.45,
+        "missing_current_intervals": 0,
         "returned_bars": 500,
-        "current_bar_count": 0,
+        "current_bar_count": 1,
         "provider_meta": {
           "symbol": "XAU/USD",
           "interval": "5min",
